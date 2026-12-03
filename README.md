@@ -43,6 +43,28 @@ python chat_multi.py   # 多轮：连续对话，模型记得上下文；输入 
 - 2026-12-01：调通第一个大模型 API（DeepSeek，单轮）；多轮对话脚本（messages 历史累积）；JOIN 全节 Q4–Q12 完成
 - 2026-12-03：仓库收口，README 补全
 
+## 效果截图
+
+词频统计工具运行：
+
+![词频统计](images/1-wordcount.png)
+
+不带参数时给用法提示而不是崩溃（早失败原则）：
+
+![错误处理](images/2-usage.png)
+
+单轮对话：Python 调用 DeepSeek API：
+
+![单轮对话](images/3-chat_once.png)
+
+多轮对话：模型记得前面说过的话：
+
+![多轮记忆](images/4-chat_multi.png)
+
+提交历史：
+
+![提交历史](images/5-commits.png)
+
 ## 学到的核心概念
 
 - **函数封装**：把逻辑包进函数，配 `sys.argv` 做成命令行工具
